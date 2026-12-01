@@ -1,0 +1,31 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# datasets and checkpoints (downloaded on first run); no slash, so links match too
+data
+*.tar.gz
+*.pt
+*.pth
+# local logs, which can contain personal paths
+log_*.txt
+*.log
+# course material (not ours to redistribute)
+COMP433-Final-Project*.pdf
+COMP433-Final-Project-Testbed*.ipynb
+# official evaluation files
+splits/
+# demo runs of the final evaluation (not official results)
+example_splits/
+example_eval.*
+example_predictions/
+# generated outputs and report documents of the finished models (kept locally)
+challenge_1/model_2_scratch_cnn/results/
+challenge_1/model_2_scratch_cnn/figures/
+challenge_1/model_2_scratch_cnn/RESULTS.md
+challenge_2/model_2_finetuned_vit/results/
+challenge_2/model_2_finetuned_vit/figures/
+challenge_2/model_2_finetuned_vit/REPORT_SECTION.md
+challenge_2/model_2_finetuned_vit/TUNING_LOG.md
