@@ -33,3 +33,4 @@ Use one environment per model: the two finished models pin different PyTorch ver
 ## Team
 Aninnda Kumar Datta 40298954
 
+Contributions of each member: `CONTRIBUTIONS.md`.

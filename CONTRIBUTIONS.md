@@ -1,0 +1,11 @@
+# Contribution section
+
+**Aninnda Kumar Datta, 40298954: Model 2 in both challenges**
+
+**Challenge 1, CNN trained from scratch.** Aninnda was responsible for the from-scratch CNN: the training and augmentation pipeline for the 100-image problems, the tuning experiments (about 1,250 development runs over 61 configurations, covering architecture, normalization, augmentation, regularization and optimization), and the frozen *best* and *fast* configurations. This included the comparison with the testbed ViT on development problems not used for tuning, the timing measurements, the final-evaluation script and the corresponding report section.
+
+**Challenge 2, partial and full fine-tuning of a pretrained ViT.** Aninnda was responsible for the fine-tuning method: unfreezing depth, head initialization, learning-rate schedules, layer-wise decay, augmentation and the choice of backbone, studied in about 3,000 development runs over 127 configurations. This included the validation protocol (20 tuning problems, 40 further problems used only after the methods were frozen), the *best* and *fast* configurations, GPU and CPU timing, the figures, the final-evaluation script and the corresponding report section.
+
+**Shared work.** Aninnda set up the team's GitHub repository and folder structure. [Add: video part, literature review, report editing, other team work.]
+
+**Use of AI tools.** An AI coding assistant (Claude Code) was used for [writing and running the Challenge 2 code, analyzing the results, and drafting the report section; state what it was used for in Challenge 1]. Aninnda [decided the method and scope, ran the experiments on own hardware, reviewed the results].
