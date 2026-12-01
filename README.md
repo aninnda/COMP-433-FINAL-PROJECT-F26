@@ -31,5 +31,5 @@ python3.12 -m venv .venv
 Use one environment per model: the two finished models pin different PyTorch versions. Datasets are not in the repository and are downloaded on first use. The instructor's testbed notebook is not redistributed here.
 
 ## Team
+Aninnda Kumar Datta 40298954
 
-Names and student IDs go in the report, not in this public repository.
