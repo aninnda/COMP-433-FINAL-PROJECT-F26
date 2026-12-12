@@ -16,6 +16,8 @@ Accepted split formats (auto-detected), same as Challenge 1:
     value range is an error rather than a silently wrong result.
   * the same dict holding *indices* (train_idx / test_idx, ...): taken into the
     CIFAR-10 training set for training and the CIFAR-10 test set for testing.
+  * the official COMP 433 split-NN.json files (train_indices / test_indices),
+    e.g. `python final_eval.py "<COMP433 splits folder>/splits"`.
 Labels may be the original CIFAR-10 ids; they are mapped to {0, 1}. Test labels
 may be absent: predictions are saved and accuracy is left blank.
 
@@ -61,6 +63,11 @@ def _read(path):
     if ext in (".pkl", ".pickle"):
         with open(path, "rb") as f:          # only open pickle files you trust
             return {k: np.asarray(v) for k, v in pickle.load(f).items()}
+    if ext == ".json":                       # official splits: integer index lists only
+        with open(path) as f:
+            d = json.load(f)
+        return {k: np.asarray(v, dtype=np.int64) for k, v in d.items()
+                if isinstance(v, list) and v and all(isinstance(i, int) for i in v)}
     raise ValueError(f"unsupported split file: {path}")
 
 
@@ -169,7 +176,7 @@ def main():
     files = []
     for p in args.paths:
         files += sorted(glob.glob(os.path.join(p, "*"))) if os.path.isdir(p) else [p]
-    files = [f for f in files if os.path.splitext(f)[1].lower() in (".npz", ".pt", ".pth", ".pkl", ".pickle")]
+    files = [f for f in files if os.path.splitext(f)[1].lower() in (".npz", ".pt", ".pth", ".pkl", ".pickle", ".json")]
     if not files:
         sys.exit("no split files found")
 

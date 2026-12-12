@@ -1,0 +1,59 @@
+{
+ "configs": {
+  "best": {
+   "arch": "vgg",
+   "width": 32,
+   "depth": 1,
+   "stages": 4,
+   "norm": "bn",
+   "drop": 0.0,
+   "opt": "sgd",
+   "lr": 0.05,
+   "wd": 0.0005,
+   "epochs": 800,
+   "batch_size": 25,
+   "warmup": 5,
+   "label_smoothing": 0.0,
+   "ema": 0.0,
+   "flip": true,
+   "shift": 4,
+   "scale": 0.0,
+   "rotate": 0.0,
+   "pad_mode": "reflection",
+   "color": 0.3,
+   "cutout": 0,
+   "mixup": 0.4,
+   "cutmix": 1.0,
+   "mix_prob": 1.0,
+   "tta": true,
+   "ensemble": 3
+  }
+ },
+ "runs": {
+  "best": [
+   {
+    "classes": [
+     2,
+     4
+    ],
+    "n_train": 100,
+    "n_test": 2000,
+    "acc": 75.4,
+    "train_s": 246.18498699999873,
+    "infer_s": 2.2910829590000503,
+    "infer_ms_per_img": 1.1455414795000252,
+    "file": "split-06.json",
+    "pred_file": "results/retime_predictions/split-06_best.npz"
+   }
+  ]
+ },
+ "hardware": {
+  "machine": "MacBook Pro",
+  "laptop": true,
+  "cpu": "Apple M2 Pro",
+  "gpu": "none (CPU only)",
+  "torch": "2.11.0",
+  "threads": 6,
+  "os": "macOS-13.0-arm64-arm-64bit"
+ }
+}

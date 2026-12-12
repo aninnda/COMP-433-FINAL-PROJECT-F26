@@ -19,6 +19,8 @@ Accepted split formats (auto-detected):
   * the same dict holding *indices* instead of images (train_idx / test_idx,
     or train_indices / test_indices): indices are taken into the CIFAR-10
     training set for training and into the CIFAR-10 test set for testing.
+  * the official COMP 433 split-NN.json files (train_indices / test_indices),
+    e.g. `python final_eval.py "<COMP433 splits folder>/splits"`.
 Labels may be the original CIFAR-10 ids; they are mapped to {0, 1}.
 Test labels may be absent: predictions are still saved, accuracy is left blank.
 If your files look different, call `run_split(xtr, ytr, xte, yte, cfg)` directly.
@@ -82,6 +84,11 @@ def _read(path):
         with open(path, "rb") as f:      # only open pickle files you trust
             d = pickle.load(f)
         return {k: np.asarray(v) for k, v in d.items()}
+    if ext == ".json":                   # official splits: integer index lists only
+        with open(path) as f:
+            d = json.load(f)
+        return {k: np.asarray(v, dtype=np.int64) for k, v in d.items()
+                if isinstance(v, list) and v and all(isinstance(i, int) for i in v)}
     raise ValueError(f"unsupported split file: {path}")
 
 
@@ -226,7 +233,7 @@ def main():
     files = []
     for p in args.paths:
         files += sorted(glob.glob(os.path.join(p, "*"))) if os.path.isdir(p) else [p]
-    files = [f for f in files if os.path.splitext(f)[1].lower() in (".npz", ".pt", ".pth", ".pkl", ".pickle")]
+    files = [f for f in files if os.path.splitext(f)[1].lower() in (".npz", ".pt", ".pth", ".pkl", ".pickle", ".json")]
 
     out = {m: [] for m in args.methods}
     for f in files:
@@ -234,7 +241,7 @@ def main():
         for m in args.methods:
             r = run_split(xtr, ytr, xte, yte, METHODS[m], seed=args.seed)
             r["file"] = os.path.basename(f)
-            r["pred_file"] = save_predictions(r, f, m, args.pred_dir)
+            r["pred_file"] = os.path.relpath(save_predictions(r, f, m, args.pred_dir), HERE)
             r.pop("pred"), r.pop("prob")
             out[m].append(r)
             print(f"{os.path.basename(f):<30} {m:<6} acc {r['acc']:6.2f}%  "
