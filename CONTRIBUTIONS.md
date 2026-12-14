@@ -8,4 +8,3 @@
 
 **Shared work.** Aninnda set up the team's GitHub repository and folder structure, and prepared summary files with the accuracy and timing of both methods for the team's comparison charts.
 
-**Use of AI tools.** In both challenges, an AI coding assistant (Claude Code) was used for writing and running the code, analyzing the results and drafting the report sections, and for adapting the final-evaluation scripts to the official split files and running the final evaluations. Aninnda decided the method and scope of both models, ran all experiments on a personal laptop (Apple M2 Pro) and reviewed the results.
