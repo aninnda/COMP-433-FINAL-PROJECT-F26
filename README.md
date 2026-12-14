@@ -11,11 +11,13 @@ Each challenge has four models, one folder per model. A finished folder is self-
 challenge_1/
   model_1_todo/
   model_2_scratch_cnn/       VGG-style CNN from scratch
-  model_3_todo/  model_4_todo/
+  model_3_todo/
+  model_4_metric_fewshot/    scratch prototypical/few-shot ViT
 challenge_2/
   model_1_todo/
   model_2_finetuned_vit/     partial / full fine-tuning of a pretrained ViT
-  model_3_todo/  model_4_todo/
+  model_3_convnext_tiny/     pretrained ConvNeXt-Tiny
+  model_4_todo/
 ```
 
 ## Run a model
