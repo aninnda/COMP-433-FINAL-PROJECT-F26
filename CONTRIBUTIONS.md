@@ -20,5 +20,3 @@ and evaluation on all 50 official instances. The evaluation code preserves the
 official label mapping and save predictions, accuracy and timing metadata.
 Hyperparameters remain fixed from the development experiments.
 
-**Use of AI tools.** OpenAI Codex supported code development, experiment
-execution, verification and report drafting.
