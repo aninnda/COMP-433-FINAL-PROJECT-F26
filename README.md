@@ -11,13 +11,13 @@ Each challenge has four models, one folder per model. A finished folder is self-
 challenge_1/
   model_1_todo/
   model_2_scratch_cnn/       VGG-style CNN from scratch
-  model_3_todo/
+  model_3_classical_features/ HOG/color features + SVM
   model_4_metric_fewshot/    scratch prototypical/few-shot ViT
 challenge_2/
   model_1_todo/
   model_2_finetuned_vit/     partial / full fine-tuning of a pretrained ViT
   model_3_convnext_tiny/     pretrained ConvNeXt-Tiny
-  model_4_todo/
+  model_4_dino/              frozen DINO + logistic regression
 ```
 
 ## Run a model
@@ -30,9 +30,13 @@ python3.12 -m venv .venv
 .venv/bin/python final_eval.py <split files or folder>
 ```
 
-Use one environment per model: the two finished models pin different PyTorch versions. Datasets are not in the repository and are downloaded on first use. The instructor's testbed notebook is not redistributed here.
+Use one environment per model: the model folders use different dependency versions. Datasets are not in the repository and are downloaded on first use. The instructor's testbed notebook is not redistributed here.
+
+Fouad's combined implementation is also available in [Fouad_COMP433.ipynb](Fouad_COMP433.ipynb).
 
 ## Team
 Aninnda Kumar Datta 40298954
+
+Fouad Elian 40273045
 
 Contributions of each member: `CONTRIBUTIONS.md`.

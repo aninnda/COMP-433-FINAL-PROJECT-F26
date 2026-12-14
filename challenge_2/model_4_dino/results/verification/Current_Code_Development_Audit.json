@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "configurations_reproduced": 850,
+  "image_embeddings_regenerated": 0,
+  "frozen_embedding_cache_reused": true,
+  "instances": 10,
+  "checkpoint_sha256": "1566d50496f27f52f07fea6094fa29b2fdd6fae89da65bdd3ebc3b24ef6b7eb7",
+  "timing_and_summary_checks": [
+    {
+      "challenge": 1,
+      "rows": 700,
+      "timing_arithmetic": "PASS",
+      "summary_statistics": "PASS"
+    },
+    {
+      "challenge": 2,
+      "rows": 150,
+      "timing_arithmetic": "PASS",
+      "summary_statistics": "PASS"
+    }
+  ],
+  "checks": [
+    {
+      "seed": 0,
+      "configurations_reproduced": 85,
+      "cache_labels_and_indices_match": true,
+      "exact_train_validation_image_duplicates": 0,
+      "split_matches_actual_instructor_notebook": true
+    },
+    {
+      "seed": 1,
+      "configurations_reproduced": 85,
+      "cache_labels_and_indices_match": true,
+      "exact_train_validation_image_duplicates": 0,
+      "split_matches_actual_instructor_notebook": true
+    },
+    {
+      "seed": 2,
+      "configurations_reproduced": 85,
+      "cache_labels_and_indices_match": true,
+      "exact_train_validation_image_duplicates": 0,
+      "split_matches_actual_instructor_notebook": true
+    },
+    {
+      "seed": 3,
+      "configurations_reproduced": 85,
+      "cache_labels_and_indices_match": true,
+      "exact_train_validation_image_duplicates": 0,
+      "split_matches_actual_instructor_notebook": true
+    },
+    {
+      "seed": 4,
+      "configurations_reproduced": 85,
+      "cache_labels_and_indices_match": true,
+      "exact_train_validation_image_duplicates": 0,
+      "split_matches_actual_instructor_notebook": true
+    },
+    {
+      "seed": 5,
+      "configurations_reproduced": 85,
+      "cache_labels_and_indices_match": true,
+      "exact_train_validation_image_duplicates": 0,
+      "split_matches_actual_instructor_notebook": true
+    },
+    {
+      "seed": 6,
+      "configurations_reproduced": 85,
+      "cache_labels_and_indices_match": true,
+      "exact_train_validation_image_duplicates": 0,
+      "split_matches_actual_instructor_notebook": true
+    },
+    {
+      "seed": 7,
+      "configurations_reproduced": 85,
+      "cache_labels_and_indices_match": true,
+      "exact_train_validation_image_duplicates": 0,
+      "split_matches_actual_instructor_notebook": true
+    },
+    {
+      "seed": 8,
+      "configurations_reproduced": 85,
+      "cache_labels_and_indices_match": true,
+      "exact_train_validation_image_duplicates": 0,
+      "split_matches_actual_instructor_notebook": true
+    },
+    {
+      "seed": 9,
+      "configurations_reproduced": 85,
+      "cache_labels_and_indices_match": true,
+      "exact_train_validation_image_duplicates": 0,
+      "split_matches_actual_instructor_notebook": true
+    }
+  ],
+  "current_audit_hardware": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "logical_cpus": 9,
+    "threads": 4,
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "versions": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scikit-image": "0.26.0",
+      "torch": "2.15.0+cpu",
+      "torchvision": "0.29.2+cpu",
+      "timm": "1.0.30",
+      "pillow": "13.0.0",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "timing_note": "Accuracy audit only. Original sequential benchmark timings are preserved; concurrent artifact work makes this audit unsuitable for new speed claims.",
+  "final_test_status": "Evaluated separately on supplied official splits"
+}

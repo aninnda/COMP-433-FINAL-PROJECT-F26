@@ -1,0 +1,25 @@
+{
+  "challenge": 1,
+  "config": {
+    "C": 10.0,
+    "features": "hog8_color8",
+    "kernel": "rbf"
+  },
+  "selection": "highest mean development accuracy",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "development_accuracy_pct": 87.61428571428571,
+  "development_std_pct": 5.4090060952799375,
+  "evaluation_status": "Development-selected configuration is locked; all 50 official evaluations are complete.",
+  "official_results": "results/final_eval.json"
+}

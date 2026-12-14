@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "official_splits": 50,
+  "development_splits": 10,
+  "training_images": 100,
+  "test_images": 2000,
+  "label_mapping": "exact official order",
+  "train_test_sources": "distinct official partitions"
+}

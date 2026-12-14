@@ -1,0 +1,5 @@
+challenge,contributor,method,official_mean_accuracy_pct,official_population_sd_pp,instances,source
+1,Fouad,HOG/color SVM,82.335,8.36614756025735,50,measured here
+1,Aninnda,"Scratch CNN, best",88.11200000000001,7.209338111088979,50,teammate repository record; not rerun here
+2,Fouad,Frozen DINO/logistic regression,98.42200000000001,1.9327224322183485,50,measured here
+2,Aninnda,"Fine-tuned ViT, best",99.359,0.9981828489810881,50,teammate repository record; not rerun here

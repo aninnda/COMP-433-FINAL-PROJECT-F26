@@ -1,0 +1,16 @@
+{
+  "model": "original DINO ViT-S/16",
+  "architecture": "vit_small_patch16_224",
+  "pretraining": "ImageNet-1k, self-supervised",
+  "checkpoint_url": "https://dl.fbaipublicfiles.com/dino/dino_deitsmall16_pretrain/dino_deitsmall16_pretrain.pth",
+  "checkpoint_sha256": "1566d50496f27f52f07fea6094fa29b2fdd6fae89da65bdd3ebc3b24ef6b7eb7",
+  "parameters": 21665664,
+  "trainable_backbone_parameters": 0,
+  "embedding_dim": 384,
+  "device": "cpu",
+  "batch_size": 32,
+  "resize": 256,
+  "crop": 224,
+  "interpolation": "bicubic",
+  "setup_including_possible_download_s": 0.3845087730001069
+}

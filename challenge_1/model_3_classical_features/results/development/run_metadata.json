@@ -1,0 +1,21 @@
+{
+  "challenge": 1,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "candidate_count": 70,
+  "fits": 700,
+  "wall_seconds": 64.652604913,
+  "timing": "Extraction measured once per descriptor and instance; charged to every candidate. Head prediction is median of 3 runs after warmup. Model/download setup separate.",
+  "metric": "Population standard deviation across sampled instances, matching testbed.",
+  "data_policy": "Each fit uses 100 train images only. No official CIFAR test batch read."
+}

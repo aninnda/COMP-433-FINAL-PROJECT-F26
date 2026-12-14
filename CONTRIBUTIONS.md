@@ -11,3 +11,14 @@
 
 **Shared work.** Aninnda set up the team's GitHub repository and folder structure, and prepared summary files with the accuracy and timing of both methods for the team's comparison charts.
 
+**Fouad Elian, 40273045: Model 3 in Challenge 1 and Model 4 in Challenge 2**
+
+My contribution covers the handcrafted HOG/color feature and SVM method and
+the frozen self-supervised DINO method. It includes development experiments,
+training-only preprocessing, checkpoint provenance, figures, report sections
+and evaluation on all 50 official instances. The final scripts preserve the
+official label mapping and save predictions, accuracy and timing metadata.
+Hyperparameters remain fixed from the development experiments.
+
+**Use of AI tools.** OpenAI Codex supported code development, experiment
+execution, verification and report drafting.

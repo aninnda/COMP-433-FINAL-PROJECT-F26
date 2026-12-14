@@ -4,5 +4,5 @@
 |---|---|---|---|
 | 1 | to be added | `model_1_todo` | |
 | 2 | Scratch CNN (VGG-style, augmentation, mixup/CutMix) | `model_2_scratch_cnn` | DONE |
-| 3 | to be added | `model_3_todo` | |
+| 3 | HOG/color features + RBF SVM | `model_3_classical_features` | DONE (50 official splits) |
 | 4 | Metric / few-shot prototypical ViT from scratch | `model_4_metric_fewshot` | notebook with saved output |

@@ -1,0 +1,865 @@
+{
+  "configs": {
+    "best": {
+      "C": 10.0,
+      "classifier": "logreg"
+    }
+  },
+  "challenge": 2,
+  "hardware": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "logical_cpus": 9,
+    "threads": 4,
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "versions": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "scikit-image": "0.26.0",
+      "torch": "2.15.0+cpu",
+      "torchvision": "0.29.2+cpu",
+      "timm": "1.0.30",
+      "pillow": "13.0.0",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "provenance": {
+    "model": "original DINO ViT-S/16",
+    "architecture": "vit_small_patch16_224",
+    "pretraining": "ImageNet-1k, self-supervised",
+    "checkpoint_url": "https://dl.fbaipublicfiles.com/dino/dino_deitsmall16_pretrain/dino_deitsmall16_pretrain.pth",
+    "checkpoint_sha256": "1566d50496f27f52f07fea6094fa29b2fdd6fae89da65bdd3ebc3b24ef6b7eb7",
+    "parameters": 21665664,
+    "trainable_backbone_parameters": 0,
+    "embedding_dim": 384,
+    "device": "cpu",
+    "batch_size": 32,
+    "resize": 256,
+    "crop": 224,
+    "interpolation": "bicubic",
+    "setup_including_possible_download_s": 0.46751758400000654
+  },
+  "runs": {
+    "best": [
+      {
+        "file": "split-01.json",
+        "classes": [
+          5,
+          8
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.85000000000001,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-01_best/predictions.npz"
+      },
+      {
+        "file": "split-02.json",
+        "classes": [
+          2,
+          0
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 97.35000000000001,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-02_best/predictions.npz"
+      },
+      {
+        "file": "split-03.json",
+        "classes": [
+          4,
+          6
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 98.25,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-03_best/predictions.npz"
+      },
+      {
+        "file": "split-04.json",
+        "classes": [
+          8,
+          5
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.85000000000001,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-04_best/predictions.npz"
+      },
+      {
+        "file": "split-05.json",
+        "classes": [
+          9,
+          7
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.65,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-05_best/predictions.npz"
+      },
+      {
+        "file": "split-06.json",
+        "classes": [
+          4,
+          2
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 95.65,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-06_best/predictions.npz"
+      },
+      {
+        "file": "split-07.json",
+        "classes": [
+          3,
+          4
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 97.39999999999999,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-07_best/predictions.npz"
+      },
+      {
+        "file": "split-08.json",
+        "classes": [
+          6,
+          4
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 97.35000000000001,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-08_best/predictions.npz"
+      },
+      {
+        "file": "split-09.json",
+        "classes": [
+          5,
+          3
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 91.05,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-09_best/predictions.npz"
+      },
+      {
+        "file": "split-10.json",
+        "classes": [
+          8,
+          1
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.1,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-10_best/predictions.npz"
+      },
+      {
+        "file": "split-11.json",
+        "classes": [
+          9,
+          1
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 96.3,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-11_best/predictions.npz"
+      },
+      {
+        "file": "split-12.json",
+        "classes": [
+          0,
+          4
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.05000000000001,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-12_best/predictions.npz"
+      },
+      {
+        "file": "split-13.json",
+        "classes": [
+          6,
+          5
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 98.95,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-13_best/predictions.npz"
+      },
+      {
+        "file": "split-14.json",
+        "classes": [
+          1,
+          3
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.65,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-14_best/predictions.npz"
+      },
+      {
+        "file": "split-15.json",
+        "classes": [
+          0,
+          4
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 98.85000000000001,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-15_best/predictions.npz"
+      },
+      {
+        "file": "split-16.json",
+        "classes": [
+          6,
+          7
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.3,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-16_best/predictions.npz"
+      },
+      {
+        "file": "split-17.json",
+        "classes": [
+          5,
+          2
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 98.5,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-17_best/predictions.npz"
+      },
+      {
+        "file": "split-18.json",
+        "classes": [
+          0,
+          2
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 96.65,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-18_best/predictions.npz"
+      },
+      {
+        "file": "split-19.json",
+        "classes": [
+          6,
+          0
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.2,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-19_best/predictions.npz"
+      },
+      {
+        "file": "split-20.json",
+        "classes": [
+          2,
+          9
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.75,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-20_best/predictions.npz"
+      },
+      {
+        "file": "split-21.json",
+        "classes": [
+          1,
+          3
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.75,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-21_best/predictions.npz"
+      },
+      {
+        "file": "split-22.json",
+        "classes": [
+          7,
+          6
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.45,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-22_best/predictions.npz"
+      },
+      {
+        "file": "split-23.json",
+        "classes": [
+          6,
+          5
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.05000000000001,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-23_best/predictions.npz"
+      },
+      {
+        "file": "split-24.json",
+        "classes": [
+          3,
+          8
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.65,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-24_best/predictions.npz"
+      },
+      {
+        "file": "split-25.json",
+        "classes": [
+          2,
+          1
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.9,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-25_best/predictions.npz"
+      },
+      {
+        "file": "split-26.json",
+        "classes": [
+          5,
+          3
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 90.64999999999999,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-26_best/predictions.npz"
+      },
+      {
+        "file": "split-27.json",
+        "classes": [
+          0,
+          8
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 97.2,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-27_best/predictions.npz"
+      },
+      {
+        "file": "split-28.json",
+        "classes": [
+          3,
+          9
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.6,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-28_best/predictions.npz"
+      },
+      {
+        "file": "split-29.json",
+        "classes": [
+          9,
+          3
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.55000000000001,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-29_best/predictions.npz"
+      },
+      {
+        "file": "split-30.json",
+        "classes": [
+          2,
+          3
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 95.7,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-30_best/predictions.npz"
+      },
+      {
+        "file": "split-31.json",
+        "classes": [
+          7,
+          2
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 98.8,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-31_best/predictions.npz"
+      },
+      {
+        "file": "split-32.json",
+        "classes": [
+          6,
+          5
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 98.85000000000001,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-32_best/predictions.npz"
+      },
+      {
+        "file": "split-33.json",
+        "classes": [
+          1,
+          4
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.95,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-33_best/predictions.npz"
+      },
+      {
+        "file": "split-34.json",
+        "classes": [
+          9,
+          4
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.9,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-34_best/predictions.npz"
+      },
+      {
+        "file": "split-35.json",
+        "classes": [
+          1,
+          5
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.85000000000001,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-35_best/predictions.npz"
+      },
+      {
+        "file": "split-36.json",
+        "classes": [
+          2,
+          5
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 98.3,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-36_best/predictions.npz"
+      },
+      {
+        "file": "split-37.json",
+        "classes": [
+          0,
+          4
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.65,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-37_best/predictions.npz"
+      },
+      {
+        "file": "split-38.json",
+        "classes": [
+          8,
+          6
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.55000000000001,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-38_best/predictions.npz"
+      },
+      {
+        "file": "split-39.json",
+        "classes": [
+          3,
+          9
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.5,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-39_best/predictions.npz"
+      },
+      {
+        "file": "split-40.json",
+        "classes": [
+          6,
+          8
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.55000000000001,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-40_best/predictions.npz"
+      },
+      {
+        "file": "split-41.json",
+        "classes": [
+          7,
+          5
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 97.3,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-41_best/predictions.npz"
+      },
+      {
+        "file": "split-42.json",
+        "classes": [
+          3,
+          0
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.05000000000001,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-42_best/predictions.npz"
+      },
+      {
+        "file": "split-43.json",
+        "classes": [
+          0,
+          7
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 98.4,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-43_best/predictions.npz"
+      },
+      {
+        "file": "split-44.json",
+        "classes": [
+          6,
+          7
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.3,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-44_best/predictions.npz"
+      },
+      {
+        "file": "split-45.json",
+        "classes": [
+          0,
+          7
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.0,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-45_best/predictions.npz"
+      },
+      {
+        "file": "split-46.json",
+        "classes": [
+          5,
+          4
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 96.95,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-46_best/predictions.npz"
+      },
+      {
+        "file": "split-47.json",
+        "classes": [
+          3,
+          6
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 96.95,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-47_best/predictions.npz"
+      },
+      {
+        "file": "split-48.json",
+        "classes": [
+          7,
+          1
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.8,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-48_best/predictions.npz"
+      },
+      {
+        "file": "split-49.json",
+        "classes": [
+          7,
+          2
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 98.35000000000001,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-49_best/predictions.npz"
+      },
+      {
+        "file": "split-50.json",
+        "classes": [
+          4,
+          1
+        ],
+        "n_train": 100,
+        "n_test": 2000,
+        "acc": 99.9,
+        "train_s": null,
+        "infer_s": null,
+        "infer_ms_per_img": null,
+        "pred_file": "predictions/split-50_best/predictions.npz"
+      }
+    ]
+  },
+  "summary": {
+    "instances": 50,
+    "labelled_instances": 50,
+    "accuracy_mean_pct": 98.42200000000001,
+    "accuracy_std_pct": 1.9327224322183485,
+    "timing_instances": 1
+  },
+  "uncached_benchmarks": [
+    {
+      "file": "split-01.json",
+      "challenge": 2,
+      "config": {
+        "C": 10.0,
+        "classifier": "logreg"
+      },
+      "n_train": 100,
+      "n_test": 2000,
+      "train_feature_s": 7.353230129999929,
+      "head_fit_s": 0.005609199999980774,
+      "train_total_s": 7.35883932999991,
+      "eval_feature_s": 149.121571518,
+      "head_predict_s": 0.002396832000044924,
+      "inference_total_s": 149.12396835000004,
+      "inference_ms_per_image": 74.56198417500002,
+      "training_labels": [
+        5,
+        8
+      ],
+      "provenance": {
+        "model": "original DINO ViT-S/16",
+        "architecture": "vit_small_patch16_224",
+        "pretraining": "ImageNet-1k, self-supervised",
+        "checkpoint_url": "https://dl.fbaipublicfiles.com/dino/dino_deitsmall16_pretrain/dino_deitsmall16_pretrain.pth",
+        "checkpoint_sha256": "1566d50496f27f52f07fea6094fa29b2fdd6fae89da65bdd3ebc3b24ef6b7eb7",
+        "parameters": 21665664,
+        "trainable_backbone_parameters": 0,
+        "embedding_dim": 384,
+        "device": "cpu",
+        "batch_size": 32,
+        "resize": 256,
+        "crop": 224,
+        "interpolation": "bicubic",
+        "setup_including_possible_download_s": 0.46751758400000654
+      },
+      "timing_protocol": "Actual uncached feature extraction and one head prediction; download, encoder setup and synthetic warmup excluded.",
+      "hardware": {
+        "cpu": "AMD EPYC 9V74 80-Core Processor",
+        "logical_cpus": 9,
+        "threads": 4,
+        "python": "3.12.16",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+        "versions": {
+          "numpy": "2.3.5",
+          "scipy": "1.17.0",
+          "pandas": "2.2.3",
+          "scikit-learn": "1.8.0",
+          "scikit-image": "0.26.0",
+          "torch": "2.15.0+cpu",
+          "torchvision": "0.29.2+cpu",
+          "timm": "1.0.30",
+          "pillow": "13.0.0",
+          "threadpoolctl": "3.6.0"
+        }
+      },
+      "label_mapping": {
+        "5": 0,
+        "8": 1
+      },
+      "split_metadata": {
+        "instance": 1,
+        "seed": 202600,
+        "classes_original": [
+          5,
+          8
+        ],
+        "class_names": [
+          "dog",
+          "ship"
+        ],
+        "label_mapping": {
+          "5": 0,
+          "8": 1
+        },
+        "train_source": "CIFAR10(train=True)",
+        "test_source": "CIFAR10(train=False)"
+      },
+      "test_accuracy_pct": 99.85000000000001
+    }
+  ],
+  "status": "COMPLETE",
+  "frozen_selection": {
+    "challenge": 2,
+    "config": {
+      "C": 10.0,
+      "classifier": "logreg"
+    },
+    "selection": "highest mean development accuracy",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "development_accuracy_pct": 99.5,
+    "development_std_pct": 0.46620482491659093,
+    "evaluation_status": "Development-selected configuration is locked; all 50 official evaluations are complete.",
+    "official_results": "results/final_eval.json"
+  },
+  "feature_cache_used": true,
+  "note": "No test-time tuning. Fresh classifier/scaler for every split. Cached features never carry classifier parameters or labels across instances.",
+  "prediction_path_base": "directory containing this JSON file"
+}
