@@ -34,6 +34,8 @@ Use one environment per model: the model folders use different dependency versio
 
 ## Team
 Aninnda Kumar Datta 40298954
+Junior Boni  40287501
+
 
 Fouad Elian 40273045
 
