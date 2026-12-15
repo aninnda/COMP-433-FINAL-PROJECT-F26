@@ -41,4 +41,7 @@ Junior Boni  40287501
 
 Fouad Elian 40273045
 
+
+Adam Fulleringer 40225794
+
 Contributions of each member: `CONTRIBUTIONS.md`.
