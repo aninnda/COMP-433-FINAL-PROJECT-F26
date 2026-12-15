@@ -11,6 +11,14 @@
 
 **Shared work.** Aninnda set up the team's GitHub repository and folder structure, and prepared summary files with the accuracy and timing of both methods for the team's comparison charts.
 
+
+**Junior Boni, 40287501: Model 4 in Challenge 1 and Model 3 in Challenge 2**
+
+**Challenge 1, metric / few-shot learning from scratch.** Junior implemented a prototypical network using a small Vision Transformer trained from scratch, with prototype-distance classification, and preserved the notebook's benchmark output. This method uses no pretrained weights or external data.
+
+**Challenge 2, pretrained CNN.** Junior benchmarked an ImageNet-pretrained ConvNeXt-Tiny using both a frozen-backbone linear probe and full fine-tuning, retaining the notebook outputs for accuracy and timing. The Challenge 1 and Challenge 2 methods are documented in separate model folders and notebooks.
+
+
 **Fouad Elian, 40273045: Model 3 in Challenge 1 and Model 4 in Challenge 2**
 
 My contribution covers the handcrafted HOG/color feature and SVM method and
